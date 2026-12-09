@@ -69,7 +69,27 @@ O sistema é distribuído como um único executável para Windows, com scripts d
 
 As imagens desta seção usam dados fictícios.
 
-<!-- prints entram aqui -->
+### Login
+Acesso restrito a pesquisadores cadastrados pelo administrador. Não existe cadastro aberto.
+
+![Tela de login](docs/prints/01-login.png)
+
+### Projetos
+Cada projeto mostra o responsável, o status e quantos animais estão cadastrados.
+
+![Lista de projetos](docs/prints/02-projetos.png)
+
+### Detalhe do projeto
+Filtros por linhagem, grupo experimental, prenhez, status e tipo de dado registrado, para localizar rapidamente cada animal do experimento.
+
+![Detalhe do projeto com filtros](docs/prints/03-detalhe-projeto.png)
+
+### Controle de acesso por projeto
+Ao criar um projeto, o administrador define o responsável, que pode alterar os dados, e os colaboradores. Um usuário também pode ser atribuído depois a um projeto existente, sempre como colaborador.
+
+![Cadastro de novo projeto](docs/prints/04-novo-projeto.png)
+
+![Atribuição de usuário a projeto](docs/prints/05-atribuir-projeto.png)
 
 ## O que aprendi
 
